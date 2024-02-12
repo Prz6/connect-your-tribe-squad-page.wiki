@@ -1,7 +1,10 @@
 Welcome to the connect-your-tribe-squad-page wiki!
 
- 
-### DOD
+### DLC
+
+### Sprintplanning
+
+### DoD
 
  1. Je hebt een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
  2. Je website is online gepubliceerd
