@@ -1,10 +1,15 @@
 Welcome to the connect-your-tribe-squad-page wiki!
 
 ### DLC
+
  [Analyseren](https://github.com/Prz6/connect-your-tribe-squad-page/wiki/Analyseren)
+
  [Ontwerpen & Designs](https://github.com/Prz6/connect-your-tribe-squad-page/wiki/Ontwerpen-&-Designs)
+
  [Bouwen](https://github.com/Prz6/connect-your-tribe-squad-page/wiki/Bouwen)
+
  [Testen](https://github.com/Prz6/connect-your-tribe-squad-page/wiki/Testen)
+
  [Integreren](https://github.com/Prz6/connect-your-tribe-squad-page/wiki/Integreren)
  
 
